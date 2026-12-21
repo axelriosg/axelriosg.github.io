@@ -594,6 +594,11 @@ body.essay a:hover {
   opacity: 0.72;
 }
 
+body.essay .main-nav__title a,
+body.essay .main-nav__title a:hover {
+  text-decoration: none;
+}
+
 body.essay .essay-watch {
   display: inline-block;
   margin: 0.2rem 0 1.4rem;
