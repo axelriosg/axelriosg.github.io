@@ -471,6 +471,15 @@ body.essay .lede {
   margin-bottom: 1.45rem;
 }
 
+body.essay .vow {
+  font-weight: 700;
+  margin: 1.55rem 0 1.15rem;
+}
+
+body.essay .part {
+  margin-top: 2.4rem;
+}
+
 body.essay h2.habit {
   display: block;
   margin: 3.6rem 0 1.2rem;
