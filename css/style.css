@@ -124,9 +124,9 @@ article.essay-lead .essay-lead__title {
     margin: 0 0 0.35rem;
     font-family: "Essay Garamond", serif;
     font-weight: 400;
-    font-size: clamp(2rem, 4vw, 2.6rem);
+    font-size: clamp(2.55rem, 5.2vw, 3.35rem);
     letter-spacing: -0.02em;
-    line-height: 1.1;
+    line-height: 1.05;
 }
 
 article.essay-lead .essay-lead__title a {
@@ -136,9 +136,10 @@ article.essay-lead .essay-lead__title a {
 
 article.essay-lead .essay-lead__text {
     margin: 0 auto;
-    max-width: 40rem;
+    max-width: 34rem;
     font-size: 1.22rem;
     line-height: 1.35;
+    text-wrap: balance;
 }
 
 .social-icon {
@@ -567,9 +568,9 @@ body.essay .beat h2 {
   border: 0;
   font-family: Cinzel, serif;
   font-weight: 500;
-  font-size: clamp(1.28rem, 2.5vw, 1.62rem);
-  line-height: 1.25;
-  letter-spacing: 0.01em;
+  font-size: clamp(1.85rem, 3.5vw, 2.35rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
   text-align: left;
   color: #111;
 }
