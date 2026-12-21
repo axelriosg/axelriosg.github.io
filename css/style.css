@@ -381,7 +381,13 @@ body.essay .essay-title {
 
 body.essay .essay-figure,
 body.essay .plate {
-  margin: 0 0 2rem;
+  width: min(16.5rem, 74%);
+  margin: 1.15rem 0 1.45rem;
+}
+
+body.essay .essay-figure {
+  width: min(18.5rem, 82%);
+  margin-top: 0;
 }
 
 body.essay .essay-figure img,
@@ -392,14 +398,8 @@ body.essay .plate img {
   filter: grayscale(1);
 }
 
-body.essay .plate {
-  margin: 2.1rem 0 2.35rem;
-}
-
 body.essay .plate.portrait {
-  width: min(20rem, 86%);
-  margin-left: auto;
-  margin-right: auto;
+  width: min(13rem, 58%);
 }
 
 body.essay .essay-figure figcaption,
@@ -414,7 +414,7 @@ body.essay .plate figcaption {
 }
 
 body.essay .plate.portrait figcaption {
-  text-align: center;
+  text-align: left;
 }
 
 body.essay p,
@@ -467,19 +467,27 @@ body.essay h2.habit em {
 }
 
 body.essay .pull {
-  margin: 2.15rem 0 2.3rem;
+  margin: 1.35rem 0 1.55rem;
   padding: 0;
   border: 0;
   font-style: italic;
   font-weight: 500;
-  font-size: clamp(1.45rem, 2.6vw, 1.8rem);
-  line-height: 1.22;
+  font-size: 1.22rem;
+  line-height: 1.48;
   text-align: left;
+  color: #111;
 }
 
-body.essay .pull.verse {
-  font-size: clamp(1.35rem, 2.4vw, 1.65rem);
-  line-height: 1.35;
+body.essay .pull.speech {
+  font-weight: 400;
+  font-size: 1.16rem;
+  line-height: 1.52;
+}
+
+body.essay .pull.line {
+  margin: 0.85rem 0 1.15rem;
+  font-size: clamp(1.65rem, 3vw, 2rem);
+  line-height: 1.18;
 }
 
 body.essay .sign {
@@ -489,19 +497,18 @@ body.essay .sign {
 }
 
 body.essay .plate.snapshot {
-  width: min(11rem, 48%);
-  margin: 0.2rem auto 2rem;
+  width: min(8.5rem, 38%);
+  margin: 0.15rem 0 1.5rem;
 }
 
-body.essay .plate.snapshot figcaption,
-body.essay .plate.portrait figcaption {
-  text-align: center;
+body.essay .plate.snapshot figcaption {
+  text-align: left;
 }
 
 body.essay .beat {
-  margin: 2.75rem 0 0;
-  padding-top: 1.35rem;
-  border-top: 1px solid rgba(17, 17, 17, 0.16);
+  margin: 2.15rem 0 0;
+  padding: 0;
+  border: 0;
 }
 
 body.essay .beat h2 {
@@ -538,17 +545,17 @@ body.essay a:hover {
 }
 
 body.essay .essay-watch {
-  display: block;
-  width: fit-content;
-  margin: 0.35rem 0 1.9rem;
-  padding: 0.72rem 0 0.55rem;
-  border-bottom: 1px solid #111;
+  display: inline-block;
+  margin: 0.2rem 0 1.4rem;
+  padding: 0;
+  border: 0;
   font-family: Cinzel, serif;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 0.28em;
   color: #111;
 }
 
