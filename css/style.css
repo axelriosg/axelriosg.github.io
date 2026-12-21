@@ -402,6 +402,7 @@ body.essay .plate.portrait {
   margin-right: auto;
 }
 
+body.essay .essay-figure figcaption,
 body.essay .plate figcaption {
   font-family: Cinzel, serif;
   font-size: 0.68rem;
@@ -487,15 +488,43 @@ body.essay .sign {
   font-weight: 500;
 }
 
-body.essay p.note {
-  margin: 0 0 1.55rem;
-  padding-top: 0.15rem;
+body.essay .plate.snapshot {
+  width: min(11rem, 48%);
+  margin: 0.2rem auto 2rem;
 }
 
-body.essay p.note strong {
+body.essay .plate.snapshot figcaption,
+body.essay .plate.portrait figcaption {
+  text-align: center;
+}
+
+body.essay .beat {
+  margin: 2.75rem 0 0;
+  padding-top: 1.35rem;
+  border-top: 1px solid rgba(17, 17, 17, 0.16);
+}
+
+body.essay .beat h2 {
+  margin: 0 0 0.85rem;
+  padding: 0;
+  border: 0;
   font-family: Cinzel, serif;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  font-size: clamp(1.28rem, 2.5vw, 1.62rem);
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-align: left;
+  color: #111;
+}
+
+body.essay .beat h2 span {
+  display: block;
+  margin: 0 0 0.38rem;
+  font-family: Cinzel, serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  line-height: 1;
 }
 
 body.essay a {
