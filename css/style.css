@@ -439,6 +439,10 @@ body.essay .plate.portrait {
   width: min(13rem, 58%);
 }
 
+body.essay .plate.scene {
+  width: min(22rem, 92%);
+}
+
 body.essay .essay-figure figcaption,
 body.essay .plate figcaption {
   font-family: Cinzel, serif;
