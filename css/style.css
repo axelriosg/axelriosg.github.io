@@ -122,11 +122,17 @@ article.essay-lead img {
 
 article.essay-lead .essay-lead__title {
     margin: 0 0 0.35rem;
-    font-family: "Essay Garamond", serif;
+    font-family: Cormorant, serif;
     font-weight: 400;
-    font-size: clamp(2.55rem, 5.2vw, 3.35rem);
-    letter-spacing: -0.02em;
-    line-height: 1.05;
+    font-size: calc(1.3rem + 0.6vw);
+    letter-spacing: normal;
+    line-height: 1.2;
+}
+
+@media (min-width: 1200px) {
+    article.essay-lead .essay-lead__title {
+        font-size: 1.75rem;
+    }
 }
 
 article.essay-lead .essay-lead__title a {
@@ -137,8 +143,13 @@ article.essay-lead .essay-lead__title a {
 article.essay-lead .essay-lead__text {
     margin: 0 auto;
     max-width: 34rem;
-    font-size: 1.22rem;
-    line-height: 1.35;
+    font-size: 1rem;
+    line-height: 1.5;
+    text-wrap: balance;
+}
+
+.main-article h3,
+.main-article p {
     text-wrap: balance;
 }
 
